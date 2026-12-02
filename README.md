@@ -13,6 +13,7 @@
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/MokshOberoi/Leetcode-solutions/tree/master/0085-maximal-rectangle) |
+| [0977-squares-of-a-sorted-array](https://github.com/MokshOberoi/Leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -29,4 +30,12 @@
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/MokshOberoi/Leetcode-solutions/tree/master/0085-maximal-rectangle) |
+## Two Pointers
+|  |
+| ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/MokshOberoi/Leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
+## Sorting
+|  |
+| ------- |
+| [0977-squares-of-a-sorted-array](https://github.com/MokshOberoi/Leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 <!---LeetCode Topics End-->
