@@ -12,6 +12,7 @@
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/MokshOberoi/Leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0085-maximal-rectangle](https://github.com/MokshOberoi/Leetcode-solutions/tree/master/0085-maximal-rectangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/MokshOberoi/Leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Dynamic Programming
@@ -33,6 +34,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/MokshOberoi/Leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/MokshOberoi/Leetcode-solutions/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
 |  |
